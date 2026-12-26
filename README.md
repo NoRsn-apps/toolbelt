@@ -4,12 +4,12 @@
 
 **One free Mac app instead of a dozen small ones.** Screenshots, screen recording, clipboard history, ZIP files, quick access from the notch and more.
 
-[**Download Toolbelt**](https://github.com/NoRsn-apps/toolbelt/releases/latest/download/Toolbelt.dmg) · [Website](https://norsn-apps.github.io/toolbelt/) · [Deutsch](https://norsn-apps.github.io/toolbelt/de.html)
+[**Download Toolbelt**](https://github.com/NoRsn-apps/toolbelt/releases/latest/download/Toolbelt.zip) · [Website](https://norsn-apps.github.io/toolbelt/) · [Deutsch](https://norsn-apps.github.io/toolbelt/de.html)
 
 ## Install
 
-1. **Move it to Applications.** Open the downloaded file and drag Toolbelt onto the Applications folder.
-2. **Allow it to open once.** Toolbelt isn’t registered with Apple, so macOS blocks it the first time. Try to open it and click “Done”. Then go to System Settings → Privacy & Security, scroll down and click “Open Anyway”.
+1. **Allow it to open once.** Open Toolbelt in your Downloads folder. If you only see Toolbelt.zip there, double-click it first. Toolbelt isn’t registered with Apple, so macOS blocks it the first time. Click “Done” and don’t move it to the Trash. Then go to System Settings → Privacy & Security, scroll down and click “Open Anyway”.
+2. **Let it install itself.** Toolbelt asks whether to install itself in the Applications folder. Click “Install”. You can then delete the copy in Downloads.
 3. **Give it two permissions.** Toolbelt asks for Accessibility, for shortcuts, windows and the mouse, and for Screen & System Audio Recording, for screenshots and videos. Restart Toolbelt afterwards.
 
 Works on Apple silicon and Intel Macs with macOS 13 or later. Screenshots need macOS 14, screen recording needs macOS 15. The notch panel needs a MacBook with a notch. In English and German.
