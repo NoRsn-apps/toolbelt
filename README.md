@@ -2,7 +2,7 @@
 
 ![Toolbelt](images/banner.jpg)
 
-**One free Mac app instead of a dozen small ones.** Screenshots, screen recording, clipboard history, ZIP files, quick access from the notch and more.
+**One free Mac app instead of a dozen small ones.** Screenshots, screen recording, clipboard history, ZIP files, quick access from the notch, video wallpapers and more.
 
 [**Download Toolbelt**](https://github.com/NoRsn-apps/toolbelt/releases/latest/download/Toolbelt.zip) · [Website](https://norsn-apps.github.io/toolbelt/) · [Deutsch](https://norsn-apps.github.io/toolbelt/de.html)
 
