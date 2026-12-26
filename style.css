@@ -28,6 +28,8 @@ img { display: block; max-width: 100%; height: auto; }
 .button { display: inline-block; background: var(--leather-deep); color: #fff3e2; text-decoration: none; font-weight: 650; font-size: 1.15rem; padding: 15px 30px; border-radius: 14px; transition: background .15s; }
 .button:hover { background: #000; }
 .facts { font-size: 1rem; margin: 16px auto 0; }
+.hint { font-size: 1rem; margin: 6px auto 0; }
+.hint a { color: inherit; font-weight: 600; }
 
 /* Der Gürtel aus dem App-Symbol */
 .belt { background: var(--leather); height: 58px; padding-block: 8px; }
@@ -47,9 +49,30 @@ section + section { border-top: 1px solid var(--line); }
 
 ol { padding: 0; margin-top: 32px; list-style: none; counter-reset: n; display: grid; gap: 28px; }
 ol li { counter-increment: n; display: grid; grid-template-columns: 44px 1fr; column-gap: 18px; }
-ol li::before { content: counter(n); grid-row: span 2; width: 44px; height: 44px; border-radius: 12px; background: var(--leather); color: var(--stitch); font: 700 1.2rem/44px ui-rounded, system-ui, sans-serif; text-align: center; }
+ol li > * { grid-column: 2; }
+ol li::before { content: counter(n); grid-column: 1; grid-row: 1 / span 2; width: 44px; height: 44px; border-radius: 12px; background: var(--leather); color: var(--stitch); font: 700 1.2rem/44px ui-rounded, system-ui, sans-serif; text-align: center; }
 ol h3 { font-size: 1.2rem; font-weight: 700; padding-top: 9px; }
 ol p { margin-top: 6px; }
+.note { margin-top: 18px; font-size: 1.1rem; }
+
+/* Nachgezeichnete Fenster von macOS: Der Knopf zum Anklicken hat einen Ring */
+.mac { --w: #fff; --t: #1d1d1f; --b: #e4e4e7; margin: 18px 0 6px; padding: 20px; max-width: 330px; border: 1px solid var(--line); border-radius: 22px; background: var(--w); color: var(--t); font-size: .9rem; line-height: 1.4; box-shadow: 0 10px 28px rgb(66 38 26 / .14); }
+.mac > * { display: block; }
+.mac b { font-weight: 650; font-size: .98rem; }
+.mac b + span { margin-top: 6px; }
+.mac .row { display: flex; gap: 12px; margin-top: 18px; }
+.mac i { font-style: normal; font-weight: 550; text-align: center; padding: 7px 12px; border-radius: 999px; background: var(--b); }
+.alert .row { flex-wrap: wrap; }
+.alert i { flex: 1 1 auto; min-width: 110px; white-space: nowrap; }
+.mac .blue { background: #0a6fe8; color: #fff; }
+.mac .click { outline: 3px solid var(--orange-bottom); outline-offset: 3px; }
+.mac img, .sign { margin-bottom: 14px; }
+.sign { width: 52px; height: 46px; background: #f5b800; color: #fff; font: 800 1.7rem/54px system-ui, sans-serif; text-align: center; clip-path: polygon(50% 0, 100% 100%, 0 100%); }
+.settings { max-width: 520px; border-radius: 16px; }
+.settings .row { align-items: center; justify-content: space-between; margin-top: 12px; }
+.settings i { flex: none; }
+@media (prefers-color-scheme: dark) { .mac { --w: #2b2b2e; --t: #f2f2f4; --b: #4a4a4f; } }
+@media (max-width: 480px) { .settings .row { flex-direction: column; align-items: flex-start; } }
 .needs { margin-top: 40px; color: var(--soft); }
 
 footer { background: var(--leather-deep); color: #e8d5c3; padding-block: 44px; }

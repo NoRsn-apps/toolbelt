@@ -25,6 +25,7 @@
     <p class="lead">One free Mac app instead of a dozen small ones.</p>
     <a class="button" href="https://github.com/NoRsn-apps/toolbelt/releases/latest/download/Toolbelt.zip">Download for Mac</a>
     <p class="facts">Free · Version 2.0 · 4 MB · macOS 13 or later</p>
+    <p class="hint">macOS will warn you once. <a href="#install">See how to allow Toolbelt</a></p>
   </div>
 </header>
 <div class="belt" aria-hidden="true"></div>
@@ -62,9 +63,28 @@
   </section>
   <section id="install">
     <h2>Install Toolbelt</h2>
+    <p class="note">Toolbelt is free, and I don’t pay for Apple’s app check, which costs $99 a year. That’s why macOS warns you once. Only continue if you downloaded Toolbelt from this page.</p>
     <ol>
-      <li><h3>Allow it to open once</h3><p>Open Toolbelt in your Downloads folder. If you only see Toolbelt.zip there, double-click it first. Toolbelt isn’t registered with Apple, so macOS blocks it the first time. Click “Done” and don’t move it to the Trash. Then go to System Settings → Privacy &amp; Security, scroll down and click “Open Anyway”.</p></li>
-      <li><h3>Let it install itself</h3><p>Toolbelt asks whether to install itself in the Applications folder. Click “Install”. You can then delete the copy in Downloads.</p></li>
+      <li><h3>Open Toolbelt</h3><p>Open Toolbelt in your Downloads folder. If you only see Toolbelt.zip there, double-click it first.</p></li>
+      <li><h3>Click “Done”</h3><p>macOS shows this warning. Click “Done”. Careful: “Move to Trash” deletes Toolbelt again, and you’d have to start over.</p>
+      <figure class="mac alert" role="img" aria-label="The macOS warning with the buttons Done and Move to Trash. Done is marked.">
+        <span class="sign">!</span>
+        <b>“Toolbelt” Not Opened</b>
+        <span>Apple could not verify “Toolbelt” is free of malware that may harm your Mac or compromise your privacy.</span>
+        <span class="row"><i class="click">Done</i><i class="blue">Move to Trash</i></span>
+      </figure></li>
+      <li><h3>Click “Open Anyway”</h3><p>Go to System Settings → Privacy &amp; Security and scroll all the way down. Click “Open Anyway”, then confirm. macOS may ask for your password or Touch ID.</p>
+      <figure class="mac settings" role="img" aria-label="Privacy &amp; Security in System Settings with the button Open Anyway marked.">
+        <b>Security</b>
+        <span class="row"><span>“Toolbelt” was blocked to protect your Mac.</span><i class="click">Open Anyway</i></span>
+      </figure></li>
+      <li><h3>Click “Install”</h3><p>Toolbelt moves in by itself and starts again. You can then delete the copy in Downloads.</p>
+      <figure class="mac alert" role="img" aria-label="Toolbelt’s own window with the button Install marked.">
+        <img src="images/icon.png" width="52" height="52" alt="">
+        <b>Install Toolbelt in the Applications folder?</b>
+        <span>That’s where Toolbelt works most reliably. You can delete the downloaded copy afterwards.</span>
+        <span class="row"><i>Not now</i><i class="blue click">Install</i></span>
+      </figure></li>
       <li><h3>Give it two permissions</h3><p>Toolbelt asks for Accessibility, for shortcuts, windows and the mouse, and for Screen &amp; System Audio Recording, for screenshots and videos. Restart Toolbelt afterwards.</p></li>
     </ol>
     <p class="needs">Works on Apple silicon and Intel Macs with macOS 13 or later. Screenshots need macOS 14, screen recording needs macOS 15. The notch panel needs a MacBook with a notch. In English and German.</p>
